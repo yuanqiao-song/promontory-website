@@ -11,7 +11,18 @@ npm run build
 npm run preview
 ```
 
-Development and preview use port 3000. The build validates TypeScript and generates static files in `dist/`. Preview hosts are configured in `vite.config.ts`.
+Development and preview use port 3000. The build validates TypeScript and generates static files in `dist/`. Preview hosts are configured in `config/vite.config.ts`.
+
+## Repository layout
+
+- `src/`: React components, styles and bundled images.
+- `public/`: domain configuration, verification document and font licenses copied into the build.
+- `config/`: Vite, CSS processing and TypeScript configuration.
+- `scripts/`: build-time rendering.
+- `docs/`: technical maintenance notes.
+- `.github/workflows/`: website publishing.
+
+The root README introduces the company. Documentation and commit titles describe the current website and concrete technical changes.
 
 ## Implementation
 
@@ -19,7 +30,7 @@ Development and preview use port 3000. The build validates TypeScript and genera
 - `src/index.css`: typography and responsive layout.
 - `src/main.tsx`: client initialization and hydration.
 - `scripts/prerender.mjs`: generates homepage content at build time so it remains visible without JavaScript.
-- `assets/radiology-room.png`: illustrative scanner-room image, identified as a concept on the website.
+- `src/assets/radiology-room.png`: illustrative scanner-room image, identified as a concept on the website.
 - Font files are bundled locally; license notices are included in the build.
 
 Language preferences are stored locally. Navigation and contact links work without JavaScript. Motion preferences are respected.

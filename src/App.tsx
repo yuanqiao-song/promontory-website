@@ -5,7 +5,7 @@ import '@fontsource/source-sans-3/latin-600.css';
 import '@fontsource/noto-serif-sc/400.css';
 import '@fontsource/noto-serif-tc/400.css';
 import './index.css';
-import heroImage from '../assets/radiology-room.png';
+import heroImage from './assets/radiology-room.png';
 
 type Lang = 'cn' | 'zh' | 'en';
 const langs: Lang[] = ['cn', 'zh', 'en'];
