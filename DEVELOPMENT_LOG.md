@@ -1,0 +1,35 @@
+# Website Development Log
+
+## Development
+
+The website uses React, Vite, TypeScript and Tailwind CSS with Node.js 24.
+
+```sh
+npm ci
+npm run dev
+npm run build
+npm run preview
+```
+
+Development and preview use port 3000. The build validates TypeScript and generates static files in `dist/`. Preview hosts are configured in `vite.config.ts`.
+
+## Implementation
+
+- `src/App.tsx`: company information, contact details and three language variants.
+- `src/index.css`: typography and responsive layout.
+- `src/main.tsx`: client initialization and hydration.
+- `scripts/prerender.mjs`: generates homepage content at build time so it remains visible without JavaScript.
+- `assets/radiology-room.png`: illustrative scanner-room image, identified as a concept on the website.
+- Font files are bundled locally; license notices are included in the build.
+
+Language preferences are stored locally. Navigation and contact links work without JavaScript. Motion preferences are respected.
+
+## Deployment
+
+The GitHub Actions workflow builds and deploys `dist/` to GitHub Pages. Repository Pages settings must use GitHub Actions. The build includes `CNAME`, domain verification and font licenses.
+
+Production website: https://yuanqiao.io
+
+## Validation
+
+Check the production build, three language variants, responsive layout, contact links and visibility with JavaScript disabled when making relevant changes. Dependencies and generated output are excluded from version control.
