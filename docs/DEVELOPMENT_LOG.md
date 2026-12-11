@@ -35,6 +35,13 @@ The root README introduces the company. Documentation and commit titles describe
 
 Language preferences are stored locally. Navigation and contact links work without JavaScript. Motion preferences are respected.
 
+## Brand assets
+
+- `src/assets/brand/promontory-linkedin-wordmark-zh-hant.png`: 1254 × 1254 square avatar with the English wordmark and Traditional Chinese 遠嶠, for the LinkedIn company page.
+- `src/assets/brand/promontory-symbol.png`: blue and teal graphic symbol, kept separately from the typographic wordmark.
+
+The website navigation renders its wordmark as text. These image files are not automatically included in the website build.
+
 ## Deployment
 
 The GitHub Actions workflow builds and deploys `dist/` to GitHub Pages. Repository Pages settings must use GitHub Actions. The build includes `CNAME`, domain verification and font licenses.
