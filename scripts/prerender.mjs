@@ -1,5 +1,5 @@
 import { build } from 'esbuild';
-import { readFile, writeFile, rm } from 'node:fs/promises';
+import { copyFile, readFile, writeFile, rm } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { createElement } from 'react';
@@ -22,6 +22,7 @@ try {
     }}],
   });
   const { default: App } = await import(pathToFileURL(resolve('.prerender/app.mjs')).href);
+  await copyFile('src/assets/brand/promontory-linkedin-wordmark-zh-hant.png', 'dist/promontory.png');
   const html = await readFile('dist/index.html', 'utf8');
   if (!html.includes('<div id="root"></div>')) throw new Error('Missing prerender root');
   await writeFile('dist/index.html', html.replace('<div id="root"></div>', `<div id="root">${renderToString(createElement(App))}</div>`));

@@ -40,7 +40,9 @@ Language preferences are stored locally. Navigation and contact links work witho
 - `src/assets/brand/promontory-linkedin-wordmark-zh-hant.png`: 1254 × 1254 square avatar with the English wordmark and Traditional Chinese 遠嶠, for the LinkedIn company page.
 - `src/assets/brand/promontory-symbol.png`: blue and teal graphic symbol, kept separately from the typographic wordmark.
 
-The website navigation renders its wordmark as text. These image files are not automatically included in the website build.
+The navigation renders the wordmark as text. The build publishes the bilingual wordmark at `/promontory.png` for link previews and the organization logo. The graphic symbol stays out of the build.
+
+`index.html` links the WebSite to its publisher in JSON-LD. Promontory is the public name, Promontory Technology Limited is the legal name, and Yuanqiao is the romanization of 远峤 (遠嶠). All language variants share the canonical URL `https://yuanqiao.io/`.
 
 ## Deployment
 
